@@ -2,15 +2,6 @@
 
 +91-8764137653 | [avikax24@gmail.com](mailto:avikax24@gmail.com) | [LinkedIn](https://linkedin.com/in/avika-sahu) | [GitHub](https://github.com/Avika24)
 
-## EDUCATION
-
-**Jaypee University of Engineering and Technology**  
-B.Tech, Computer Science and Engineering | 2024–2028  
-CGPA: 7.47/10
-
-**Disha Delphi Public School**  
-Class XII, CBSE (2024) | Class X, CBSE (2022)
-
 ## TECHNICAL SKILLS
 
 - **Languages:** Python, C++, C, SQL, HTML, CSS
@@ -45,6 +36,16 @@ Python, Streamlit, Gemini API, Pydantic, Pytest | [GitHub Repository](https://gi
 - Built a document-processing application that converts pasted text, TXT files, and text-based PDFs into summaries, key points, action items, owners, deadlines, and key dates using Gemini.
 - Enforced structured responses with Pydantic validation and retry handling; checked extracted action items against source quotes using normalized and fuzzy text matching.
 - Added CSV/JSON exports and automated tests with mocked Gemini responses to test extraction, document loading, schema validation, and evidence checks.
+
+## EDUCATION
+
+**Jaypee University of Engineering and Technology**  
+B.Tech, Computer Science and Engineering | 2024–2028  
+CGPA: 7.47/10
+
+**Disha Delphi Public School**  
+Class XII, CBSE (2024) | Class X, CBSE (2022)
+
 
 ## LEADERSHIP & ACTIVITIES
 
