@@ -1,6 +1,6 @@
 # AVIKA SAHU
 
-+91-8764137653 | [avikax24@gmail.com](mailto:avikax24@gmail.com) | [LinkedIn](https://linkedin.com/in/avika-sahu) | [GitHub](https://github.com/Avika24)
+[avikax24@gmail.com](mailto:avikax24@gmail.com) | [LinkedIn](https://linkedin.com/in/avika-sahu) | [GitHub](https://github.com/Avika24)
 
 ## TECHNICAL SKILLS
 
